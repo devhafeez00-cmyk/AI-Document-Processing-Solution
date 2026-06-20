@@ -1,0 +1,18 @@
+Extract invoice fields from the following document text.
+
+Return the parsed output as valid JSON only.
+Include the following fields when available:
+- invoice_number
+- invoice_date
+- vendor_name
+- vendor_address
+- customer_name
+- customer_address
+- currency
+- total_amount
+- due_date
+- line_items (each with description, quantity, unit_price, and line_total)
+- tax_amount
+- payment_terms
+
+If a field is missing, omit it or set it to null.

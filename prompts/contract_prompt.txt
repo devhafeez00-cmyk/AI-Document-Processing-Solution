@@ -1,0 +1,17 @@
+Extract contract metadata and key clauses from the following text.
+
+Return only valid JSON.
+Include the following fields when available:
+- contract_title
+- parties
+- effective_date
+- termination_conditions
+- governing_law
+- contract_duration
+- payment_terms
+- renewal_terms
+- confidentiality_clauses
+- liability_clauses
+- summary
+
+If a field is missing, omit it or set it to null.
